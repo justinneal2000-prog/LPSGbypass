@@ -5,7 +5,7 @@
 // @description  Agora você pode ver porno sem pagar.
 // @author       ylfs
 // @match        https://www.lpsg.com/*
-// @grant        none
+// @grant        LPSG GOLD
 // ==/UserScript==
 
 (function() {
