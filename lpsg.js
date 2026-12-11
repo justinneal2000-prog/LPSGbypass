@@ -1,5 +1,5 @@
 // ==UserScript==
-// @dan_the_d_man       Videos LPSG
+// @raxxbesnappin      Videos LPSG
 // @namespace    http://tampermonkey.net/
 // @version      1.1
 // @description  Agora você pode ver porno sem pagar.
