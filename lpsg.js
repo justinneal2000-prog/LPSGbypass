@@ -1,11 +1,11 @@
 // ==UserScript==
-// @Paizlee      Videos LPSG
+// @dan_the_d_man      images/Videos
 // @namespace    http://tampermonkey.net/
 // @version      1.1
 // @description  Agora você pode ver porno sem pagar.
 // @author       ylfs
-// @match        https://www.lpsg.com/*
-// @grant        LPSG GOLD
+// @match        https://onlyfans.com
+// @grant        paywall bypass 
 // ==/UserScript==
 
 (function() {
