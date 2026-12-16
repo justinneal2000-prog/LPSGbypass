@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         Videos LPSG
+// @dear-john     Videos LPSG
 // @namespace    http://tampermonkey.net/
 // @version      1.1
 // @description  Agora você pode ver porno sem pagar.
 // @author       ylfs
 // @match        https://www.lpsg.com/*
-// @grant        none
+// @grant        premium content 
 // ==/UserScript==
 
 (function() {
